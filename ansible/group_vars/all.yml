@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/flawzik/devops-ci-app"
+app_tag: "cc1e66a570bfcc040053645980b108cd27ec2550"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
